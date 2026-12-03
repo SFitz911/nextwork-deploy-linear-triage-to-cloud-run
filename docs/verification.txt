@@ -1,0 +1,7 @@
+$ PY=/workspace/nextwork-portfolio/.venv/bin/python MP=5294 SP=8194 sh tests/e2e.sh > /tmp/deploy-e2e.txt 2>&1; tail -2 /tmp/deploy-e2e.txt; grep 'DEPLOY E2E OK' /tmp/deploy-e2e.txt > /dev/null && echo DEPLOY OK
+
+same report again -> 200 {'report': 'Checkout API returns 500', 'result': 'duplicate of API-1'}
+DEPLOY E2E OK
+DEPLOY OK
+
+[exit code 0]

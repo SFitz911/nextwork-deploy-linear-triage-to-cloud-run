@@ -1,0 +1,10 @@
+image built: 134 MB
+healthz: {"configured":true,"ok":true}
+user: 10001
+signed -> 200 {'priority': 2, 'report': 'Checkout API returns 500', 'result': 'created API-1'}
+replay -> 409 {'error': 'replayed request'}
+wrong secret -> 401 {'error': 'bad signature'}
+tampered body -> 401 {'error': 'bad signature'}
+old timestamp -> 401 {'error': 'stale or missing timestamp'}
+same report again -> 200 {'report': 'Checkout API returns 500', 'result': 'duplicate of API-1'}
+DEPLOY E2E OK
